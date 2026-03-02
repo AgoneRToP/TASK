@@ -93,40 +93,69 @@ const server = http.createServer((req, res) => {
                 body += chunk;
             });
 
-            try {
-                req.on("end", () => {
+            req.on("end", () => {
+                try {
                     const task = JSON.parse(body)
-
-                    const lastTask = data.sort((a, b) => a.id - b.id).at(-1)
-
-                    const newTask = {
-                        ...task,
-                        id: (lastTask?.id || 0) + 1,
-                    }
+                    const maxId = data.reduce((max, t) => Math.max(max, t.id), 0)
+                    const newTask = { ...task, id: maxId + 1 }
 
                     data.push(newTask)
 
                     fs.writeFileSync("./tasks.json", JSON.stringify(data, null, 2), "utf-8");
-                    
+                        
                     res.end(
                         JSON.stringify({
                             success: true,
                             message: `Задача с ID: ${newTask.id} успешно добавлено`
                         })
+                     );
+                    
+                } catch (err) {
+                    res.statusCode = 400;
+                    res.end(
+                        JSON.stringify({
+                            success: false,
+                            message: "Ошибка обработки данных"
+                        })
                     );
-                })
-
-            } catch (err) {
-                res.statusCode = 400;
-                res.end(
-                    JSON.stringify({
-                        success: false,
-                        message: "Ошибка обработки данных"
-                    })
-                );
-            }
+                }
+            })
             return;
         }
+    }
+    if (method === "PUT" && urls[1] == "tasks" && urls[2]){
+        const id = parseInt(urls[2])
+        let body =""
+
+        req.on("data", (chunk) => {
+                body += chunk;
+            });
+        req.on("end", () => {
+            try {
+                const taskIndex = data.findIndex(el => el.id === id)
+
+                if (taskIndex === -1) {
+                        res.statusCode = 404;
+                        return res.end(JSON.stringify({ success: false, message: "Задача не найдена" }))
+                    }
+
+                const updatedData = JSON.parse(body);
+
+                data[taskIndex] = { ...updatedData, id };
+
+                fs.writeFileSync("./tasks.json", JSON.stringify(data, null, 2), "utf-8")
+
+                res.end(JSON.stringify({
+                        success: true,
+                        message: `Задача ${id} обновлена`,
+                        data: data[taskIndex]
+                    }))
+            } catch (err) {
+                res.statusCode = 400;
+                res.end(JSON.stringify({ success: false, message: "Ошибка валидации JSON" }))
+            }
+            return;
+        })
     }
 })
 

@@ -5,9 +5,9 @@
     "completed": false
   },
   {
-    "id": 2,
-    "title": "Kitob o'qish",
-    "completed": true
+    "title": "Offis",
+    "completed": true,
+    "id": 2
   },
   {
     "id": 3,
