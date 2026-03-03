@@ -1,0 +1,92 @@
+[
+    {
+      "id": "1",
+      "title": "O'zbekistonning poytaxti qaysi shahar?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "Samarqand", "is_correct": false },
+        { "answer_id": 2, "answer_title": "Toshkent", "is_correct": true },
+        { "answer_id": 3, "answer_title": "Buxoro", "is_correct": false }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Amir Temur nechanchi yilda tug'ilgan?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "1336-yil", "is_correct": true },
+        { "answer_id": 2, "answer_title": "1441-yil", "is_correct": false },
+        { "answer_id": 3, "answer_title": "1200-yil", "is_correct": false }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "JavaScript-da o'zgarmasni e'lon qilish uchun qaysi kalit so'z ishlatiladi?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "var", "is_correct": false },
+        { "answer_id": 2, "answer_title": "let", "is_correct": false },
+        { "answer_id": 3, "answer_title": "const", "is_correct": true }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Dunyodagi eng katta okean qaysi?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "Atlantika okeani", "is_correct": false },
+        { "answer_id": 2, "answer_title": "Tinch okeani", "is_correct": true },
+        { "answer_id": 3, "answer_title": "Hind okeani", "is_correct": false }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Alisher Navoiy qaysi asarni yozgan?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "Xamsa", "is_correct": true },
+        { "answer_id": 2, "answer_title": "Boburnoma", "is_correct": false },
+        { "answer_id": 3, "answer_title": "O'tkan kunlar", "is_correct": false }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Suvning kimyoviy formulasi qanday?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "CO2", "is_correct": false },
+        { "answer_id": 2, "answer_title": "H2O", "is_correct": true },
+        { "answer_id": 3, "answer_title": "O2", "is_correct": false }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Qaysi sayyora 'Qizil sayyora' deb ataladi?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "Venera", "is_correct": false },
+        { "answer_id": 2, "answer_title": "Mars", "is_correct": true },
+        { "answer_id": 3, "answer_title": "Yupiter", "is_correct": false }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Inson tanasida nechta buyrak bor?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "1 ta", "is_correct": false },
+        { "answer_id": 2, "answer_title": "2 ta", "is_correct": true },
+        { "answer_id": 3, "answer_title": "3 ta", "is_correct": false }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Yilning eng qisqa oyi qaysi?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "Yanvar", "is_correct": false },
+        { "answer_id": 2, "answer_title": "Fevral", "is_correct": true },
+        { "answer_id": 3, "answer_title": "Iyun", "is_correct": false }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Eng tez uchadigan qush qaysi?",
+      "answers": [
+        { "answer_id": 1, "answer_title": "Lochin", "is_correct": true },
+        { "answer_id": 2, "answer_title": "Burgut", "is_correct": false },
+        { "answer_id": 3, "answer_title": "Qaldirg'och", "is_correct": false }
+      ]
+    }
+]
